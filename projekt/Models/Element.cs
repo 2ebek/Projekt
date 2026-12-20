@@ -1,15 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace projekt.Models;
+﻿namespace projekt.Models;
 
 public class Element
 {
     public int Id { get; set; }
     public string Tytul { get; set; } = "";
-    public Priorytet Priorytet { get; set; } = Priorytet.Normalny;
-    public override string ToString() => $"[{Priorytet}] {Tytul}";
+    public StatusWypozyczenia Status { get; set; } = StatusWypozyczenia.Dostepny;
+
+    public override string ToString() => $"[{Status}] {Tytul}";
 }

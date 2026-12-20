@@ -1,17 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿namespace projekt.Models;
 
-namespace WypozyczalniaSprzetuSportowego.Models
+public class Osoba
 {
-   public abstract class Osoba
-    {
-        public int Id { get; set; }
-        public string Imie { get; set; } = string.Empty;
-        public string Nazwisko { get; set; } = string.Empty;
-        public string Telefon { get; set; } = string.Empty;
-        public string PelneImieINazwisko => $"{Imie} {Nazwisko}".Trim();
-    }
+    public int Id { get; set; }
+    public string ImieNazwisko { get; set; } = "";
+    public string Telefon { get; set; } = "";
+
+    public override string ToString() => $"{ImieNazwisko} ({Telefon})";
 }

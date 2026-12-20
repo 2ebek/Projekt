@@ -3,11 +3,11 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-
 namespace projekt.Models;
-public enum Priorytet
+
+public enum StatusWypozyczenia
 {
-    Niski,
-    Normalny,
-    Wysoki
+    Dostepny,
+    Wypozyczony,
+    Serwis
 }

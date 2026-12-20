@@ -8,9 +8,9 @@ using projekt.Models;
 
 namespace projekt.Services;
 
-public class MagazynZadan
+public class MagazynSprzetu
 {
-    public List<Zadanie> Lista { get; set; } = new();
+    public List<SprzetSportowy> Lista { get; set; } = new();
 
     public void Zapisz(string sciezka)
     {
@@ -22,6 +22,6 @@ public class MagazynZadan
     {
         if (!File.Exists(sciezka)) return;
         var json = File.ReadAllText(sciezka);
-        Lista = JsonSerializer.Deserialize<List<Zadanie>>(json) ?? new();
+        Lista = JsonSerializer.Deserialize<List<SprzetSportowy>>(json) ?? new();
     }
 }
