@@ -9,13 +9,12 @@ public class SprzetSportowy
 {
     public int Id { get; set; }
     public string Nazwa { get; set; } = "";
-    public string Kategoria { get; set; } = "";
+    public string Kategoria { get; set; } = "Ogólne";
+    public string Rozmiar { get; set; } = "M";
+    public decimal CenaZaDzien { get; set; }
     public StatusWypozyczenia Status { get; set; } = StatusWypozyczenia.Dostepny;
-    public string? Wypozyczajacy { get; set; }
 
-    public override string ToString()
-    {
-        var kto = string.IsNullOrWhiteSpace(Wypozyczajacy) ? "" : $" - {Wypozyczajacy}";
-        return $"[{Status}] {Nazwa} ({Kategoria}){kto}";
-    }
+    public override string ToString() =>
+        $"[{Id}] {Nazwa} ({Kategoria}, rozm. {Rozmiar}) - {CenaZaDzien:0.00} zł/doba - {Status}";
 }
+
